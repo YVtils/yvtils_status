@@ -14,6 +14,33 @@ sites:
     icon: https://api.yvtils.net/images/yvtils_logo
   - name: YVtils Panel
     url: https://panel.yvtils.net
+  - name: Books
+    url: https://books.yvtils.net
+    icon: https://api.yvtils.net/images/yvtils_logo
+  - name: Design System
+    url: https://designsystem.yvtils.net
+    icon: https://raw.githubusercontent.com/storybookjs/brand/92d14f36956244f79d5d9833386367e0e1e9bde5/icon/icon-storybook-square.svg
+  - name: Immich
+    url: https://immich.yvtils.net
+    icon: https://icons.duckduckgo.com/ip3/immich.yvtils.net.ico
+  - name: Traefik
+    url: https://traefik.yvtils.net
+    icon: https://raw.githubusercontent.com/traefik/traefik/ab1ac8cf1eee7d328b04bf7cf4efaa2a399874ea/webui/public/favicon.ico
+  - name: Dependency Track
+    url: https://dependencytrack.yvtils.net
+    icon: https://raw.githubusercontent.com/DependencyTrack/branding/master/favicon.ico
+  - name: VPN
+    url: https://vpn.yvtils.de
+    icon: https://api.yvtils.net/images/yvtils_logo
+  - name: Docs
+    url: https://docs.yvtils.net
+    icon: https://icons.duckduckgo.com/ip3/docs.yvtils.net.ico
+  - name: Registry
+    url: https://registry.yvtils.net
+    icon: https://raw.githubusercontent.com/docker/.github/main/profile/docker-logo-blue.svg
+  - name: Grafana
+    url: https://grafana.yvtils.net
+    icon: https://raw.githubusercontent.com/grafana/grafana/main/public/img/grafana_icon.svg
   - name: YV-SE-H-001
     check: "tcp-ping"
     url: yv-se-h-001.yvtils.net
