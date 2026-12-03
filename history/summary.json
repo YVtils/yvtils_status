@@ -89,19 +89,17 @@
     "icon": "https://api.yvtils.net/images/yvtils_logo",
     "slug": "books",
     "status": "up",
-    "uptime": "21.05%",
-    "uptimeDay": "21.05%",
-    "uptimeWeek": "21.05%",
-    "uptimeMonth": "21.05%",
-    "uptimeYear": "21.05%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 574,
     "timeDay": 574,
     "timeWeek": 574,
     "timeMonth": 574,
     "timeYear": 574,
-    "dailyMinutesDown": {
-      "2026-12-03": 4
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Design System",
@@ -109,19 +107,17 @@
     "icon": "https://raw.githubusercontent.com/storybookjs/brand/92d14f36956244f79d5d9833386367e0e1e9bde5/icon/icon-storybook-square.svg",
     "slug": "design-system",
     "status": "up",
-    "uptime": "18.98%",
-    "uptimeDay": "18.98%",
-    "uptimeWeek": "18.98%",
-    "uptimeMonth": "18.98%",
-    "uptimeYear": "18.98%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 559,
     "timeDay": 559,
     "timeWeek": 559,
     "timeMonth": 559,
     "timeYear": 559,
-    "dailyMinutesDown": {
-      "2026-12-03": 4
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Immich",
@@ -147,19 +143,17 @@
     "icon": "https://raw.githubusercontent.com/traefik/traefik/ab1ac8cf1eee7d328b04bf7cf4efaa2a399874ea/webui/public/favicon.ico",
     "slug": "traefik",
     "status": "up",
-    "uptime": "17.88%",
-    "uptimeDay": "17.88%",
-    "uptimeWeek": "17.88%",
-    "uptimeMonth": "17.88%",
-    "uptimeYear": "17.88%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 557,
     "timeDay": 557,
     "timeWeek": 557,
     "timeMonth": 557,
     "timeYear": 557,
-    "dailyMinutesDown": {
-      "2026-12-03": 4
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Dependency Track",
@@ -167,19 +161,17 @@
     "icon": "https://raw.githubusercontent.com/DependencyTrack/branding/master/favicon.ico",
     "slug": "dependency-track",
     "status": "up",
-    "uptime": "16.39%",
-    "uptimeDay": "16.39%",
-    "uptimeWeek": "16.39%",
-    "uptimeMonth": "16.39%",
-    "uptimeYear": "16.39%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 550,
     "timeDay": 550,
     "timeWeek": 550,
     "timeMonth": 550,
     "timeYear": 550,
-    "dailyMinutesDown": {
-      "2026-12-03": 4
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "VPN",
@@ -223,19 +215,17 @@
     "icon": "https://raw.githubusercontent.com/docker/.github/main/profile/docker-logo-blue.svg",
     "slug": "registry",
     "status": "up",
-    "uptime": "14.70%",
-    "uptimeDay": "14.70%",
-    "uptimeWeek": "14.70%",
-    "uptimeMonth": "14.70%",
-    "uptimeYear": "14.70%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 586,
     "timeDay": 586,
     "timeWeek": 586,
     "timeMonth": 586,
     "timeYear": 586,
-    "dailyMinutesDown": {
-      "2026-12-03": 4
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Grafana",
