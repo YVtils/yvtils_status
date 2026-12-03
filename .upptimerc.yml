@@ -46,6 +46,14 @@ sites:
     url: yv-se-h-001.yvtils.net
     port: 22
 
+workflowSchedule:
+  uptime: "2/5 * * * *"
+  responseTime: "3 23 * * *"
+  graphs: "3 0 * * *"
+  summary: "13 0 * * *"
+  updateTemplate: "23 0 * * *"
+  staticSite: "3 1 * * *"
+  updates: "3 3 * * *"
 
 status-website:
   cname: status.yvtils.net
